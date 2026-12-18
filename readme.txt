@@ -1,6 +1,6 @@
 RAINSHIFT
-Single-player offline simulation | Player guide and feature list
-Game file: Rainshift.html
+Single-player simulation | Player guide and feature list
+Game file: index.html
 
 You are a courier working the night shift in a rainy cyberpunk town. Take
 deliveries, buy food and earn enough for Room 27 at the No-Tell Motel.
@@ -9,18 +9,24 @@ You decide when to end the shift. There is no fixed final night.
 START PLAYING
 -------------
 
-1. Save Rainshift.html to your device. Double-click it or open it from a
-   modern browser with JavaScript and WebGL enabled.
-2. Open the downloaded file directly. The game checks for a local file
-   address (file://). A web preview or local web server won't start it.
-3. Press a movement key or tap the game to start sound. Use the speaker
-   button if your browser is still waiting for an audio interaction.
+Open index.html in a modern browser with WebGL and JavaScript enabled.
 
-All game code, graphics, fonts and audio generation are in the HTML file.
-You can disconnect from the internet before opening it. No installation,
-account, multiplayer connection, AI service or external game server is
-required. The Pay AI terminal and all character dialogue use local scripts.
-This readme is optional and can be kept anywhere.
+  GitHub Pages    Open the published game URL. The HTML file contains
+                  the whole game. You need a connection to load it.
+  Offline         Download index.html and open it directly from your device.
+                  No local server or internet connection is required.
+
+To publish an update, replace index.html in your GitHub Pages publishing
+folder and commit the change. After deployment, refresh the game page.
+The repository's code viewer only displays the source.
+
+Press a movement key or tap the game to start sound. Use the speaker
+button if your browser is still waiting for an audio interaction.
+
+All game code, images, fonts and audio generation are in the HTML file.
+Gameplay runs entirely in the browser. No account, multiplayer connection,
+AI service or game server is required. The Pay AI terminal and character
+dialogue use local scripts. This readme is optional.
 
 YOUR FIRST NIGHT
 ----------------
@@ -62,7 +68,7 @@ your courier without a keyboard.
 FINDING YOUR WAY
 ----------------
 
-The status display shows your credits, night number, energy bar and offline
+The status display shows your credits, night number, energy bar and
 single-player status. The clock advances with movement. Sleeping starts
 the next night at 22:00. The clock alone does not end your shift.
 
@@ -207,16 +213,21 @@ delivery, position, camera direction, current area, room status and the
 privacy choice. Stop moving and let any meal or sleep sequence finish
 before closing the game.
 
-Use the same browser, profile and file location to resume. Moving or
-renaming the HTML, switching browsers, clearing browser data or using
+The hosted game and the downloaded file have separate saves. Progress
+does not transfer automatically between them. Reopen the same web address
+or local file with the same browser profile to resume.
+
+Moving or renaming the HTML, switching browsers, clearing browser data or using
 private browsing can make a save unavailable. Copying the HTML alone
 does not transfer your progress. There is no cloud save or account.
 
 To start over, open H or ?, choose Reset game, then Erase save. This
 clears the local Rainshift save and reloads the game.
 
-If you see only a download message, open the saved HTML directly from
-your device. If the 3D scene is blank, check that JavaScript and WebGL
+If you see a message telling you to download Rainshift.html, an older
+copy is running. Confirm that the published index.html is the updated
+file, then hard-refresh with Ctrl+Shift+R (Windows) or Cmd+Shift+R (Mac).
+If the 3D scene is blank, check that JavaScript and WebGL
 are enabled. If an interaction is missing, move closer to the person,
 stool, reader or door and check the action prompt. If the game reports
 that local saving is unavailable, allow local storage in your browser.
